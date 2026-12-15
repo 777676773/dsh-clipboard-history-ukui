@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "剪贴板历史（Win+V）",
+    "description": "在银河麒麟 / UKUI Wayland 桌面按 Win+V 打开可搜索的剪贴板历史，选中条目即可粘贴。支持的界面是 X11/XWayland 应用；原生 Wayland 窗口会自动把内容放回剪贴板，请再手动按 Ctrl+V。依赖系统 python3 与 PyQt5。",
+    "detail": "docs/DETAIL.md"
+  }
+}

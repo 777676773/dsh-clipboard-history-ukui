@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-clipboard-history-ukui
+      name: dsh-clipboard-history-ukui
+      config: {}

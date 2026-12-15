@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Clipboard history (Win+V)",
+    "description": "Searchable system clipboard history for Kylin / UKUI Wayland: press Win+V to open the list, then choose an entry to paste it. Auto-paste works in X11/XWayland apps; native Wayland windows get the text back on the clipboard and need a manual Ctrl+V. Requires system python3 and PyQt5.",
+    "detail": "docs/DETAIL.md"
+  }
+}
