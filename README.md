@@ -43,4 +43,6 @@ dsh plugin --profile web add github:777676773/dsh-clipboard-history-ukui
 - 原生 Wayland 窗口不能自动发送 Ctrl+V，需手动确认粘贴。
 - 快捷键与 DSH 一样依赖当前图形会话；在不同机器上由各自桌面环境配置。
 
-MIT License.
+## 许可证
+
+MIT

@@ -14,6 +14,7 @@ DSH 插件市场（dsh-market）展示的是 [awesome-dsh-plugin](https://github
 ## 还需满足 / 操作
 
 1. 仓库创建满 **1 天**，并设置 topic `dsh-plugin`（已添加）。
+   仓库创建于 2026-12-15 11:15（Asia/Shanghai），**2026-12-16 11:15 之后**再提交 PR。
 2. Fork `awesome-dsh-plugin/awesome-dsh-plugin`。
 3. 在 fork 里新增 `data/plugins/777676773__dsh-clipboard-history-ukui.yml`，内容复制 `market/entry.yml`。
 4. 向 `awesome-dsh-plugin/awesome-dsh-plugin` 的 `main` 分支提交 PR，一个 PR 只提交这一个 yml。
